@@ -1,29 +1,39 @@
 <!-- ═══════════════════════════════════════════════════════════════════════════
      ✦  S A M I T H U   D I N I L  ✦
-     Full-Stack Developer · Co-Founder @ DualSyntax · Sri Lanka 🇱🇰
+     Full-Stack Engineer · Co-Founder @ DualSyntax · Sri Lanka 🇱🇰
      ═══════════════════════════════════════════════════════════════════════════ -->
 
 <!-- ─────────────────────────────  HERO  ───────────────────────────────────── -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E0FF,50:6C63FF,100:FF6FD8&height=220&section=header&text=Samithu%20Dinil&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Co-Founder%20%40%20DualSyntax&descAlignY=60&descSize=18&animation=twinkling" width="100%" />
-
 <a href="https://samithudinil.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=700&color=00E0FF&center=true&vCenter=true&width=800&height=50&lines=Building+fast%2C+clean+web+experiences.;From+Sri+Lanka+%F0%9F%87%B1%F0%9F%87%B0+%E2%80%94+shipping+worldwide.;Turning+coffee+into+production+code+%E2%98%95;Co-Founder+%40+DualSyntax+Agency+%F0%9F%9A%80;Let%27s+build+something+legendary." />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0F172A&height=260&section=header&text=Samithu%20Dinil&fontSize=76&fontColor=38BDF8&fontAlignY=40&desc=Full-Stack%20Engineer%20%E2%80%A2%20Co-Founder%20%40%20DualSyntax&descAlignY=62&descSize=18&descColor=94A3B8&animation=twinkling" width="100%" />
 </a>
 
+<a href="https://samithudinil.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=820&height=50&lines=Designing+systems+that+scale.;Shipping+products+that+matter.;%F0%9F%87%B1%F0%9F%87%B0+Sri+Lanka+%E2%86%92+Worldwide;Co-Founder+%40+DualSyntax+%E2%9C%A6;Turning+ideas+into+production+code." />
+</a>
+
+<br/>
+
+<!-- Glass-style social bar -->
+<a href="https://samithudinil.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8&labelColor=0F172A" /></a>
+<a href="https://dualsyntax.com">
+  <img src="https://img.shields.io/badge/DualSyntax-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8&labelColor=0F172A" /></a>
+<a href="mailto:hello@dualsyntax.com">
+  <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=0F172A" /></a>
+<a href="https://github.com/ThelaOffcial">
+  <img src="https://img.shields.io/badge/Follow-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0F172A" /></a>
+<a href="https://linkedin.com/in/samithudinil">
+  <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=0F172A" /></a>
+
 <br/><br/>
 
-<a href="https://samithudinil.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=00E0FF&labelColor=0D1117" /></a>
-<a href="https://dualsyntax.com"><img src="https://img.shields.io/badge/DualSyntax-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00E0FF&labelColor=0D1117" /></a>
-<a href="mailto:hello@dualsyntax.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00E0FF&labelColor=0D1117" /></a>
-<a href="https://github.com/ThelaOffcial"><img src="https://img.shields.io/badge/Follow-0D1117?style=for-the-badge&logo=github&logoColor=00E0FF&labelColor=0D1117" /></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=ThelaOffcial&label=Profile%20Views&color=00E0FF&style=flat-square&labelColor=0D1117" />
-<img src="https://img.shields.io/github/followers/ThelaOffcial?label=Followers&style=flat-square&color=00E0FF&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/Open%20to%20Work-00E0FF?style=flat-square&labelColor=0D1117" />
+<img src="https://komarev.com/ghpvc/?username=ThelaOffcial&label=Profile%20Views&color=38BDF8&style=flat-square&labelColor=0F172A" />
+<img src="https://img.shields.io/github/followers/ThelaOffcial?label=Followers&style=flat-square&color=38BDF8&labelColor=0F172A" />
+<img src="https://img.shields.io/badge/Open%20to%20Work-38BDF8?style=flat-square&labelColor=0F172A" />
+<img src="https://img.shields.io/badge/Remote%20Ready-38BDF8?style=flat-square&labelColor=0F172A" />
 
 </div>
 
@@ -31,21 +41,22 @@
 
 <!-- ══════════════════════════════  ABOUT  ══════════════════════════════════ -->
 
-<img align="right" width="300" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" />
+<img align="right" width="320" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" />
 
 ### `⟩` About
 
-I'm a **full-stack developer** from Sri Lanka 🇱🇰, co-founding **[Dual Syntax](https://dualsyntax.com)** — a dev agency crafting websites, apps, and digital products for clients worldwide.
+Full-stack engineer from **Sri Lanka 🇱🇰**, co-founding **[DualSyntax](https://dualsyntax.com)** — a dev studio shipping websites, apps, and digital products to clients worldwide.
 
-I obsess over **clean architecture**, **blazing-fast load times**, and **shipping products that actually work**.
+I care deeply about **clean architecture**, **sub-second load times**, and **products that actually ship**. Less noise, more signal.
 
 <br/>
 
 **🔭 Currently**
-- Scaling **Dual Syntax** into a global studio
-- Exploring **AI** & **automation** at scale
+
+- 🌍 Scaling **DualSyntax** into a global studio
+- 🤖 Exploring **AI** & **automation** at scale
 - 🎓 IT Student — Advanced Diploma @ ILT Campus
-- 💼 Open for **freelance & remote work**
+- 💼 Open for **freelance & remote** opportunities
 
 <br clear="right"/>
 
@@ -57,6 +68,15 @@ I obsess over **clean architecture**, **blazing-fast load times**, and **shippin
 
 <img src="https://skillicons.dev/icons?i=ts,js,python,php,kotlin,react,nextjs,nodejs,tailwind,postgres,mongodb,mysql,firebase,docker,git,github,vercel,linux,figma&theme=dark&perline=10" />
 
+<br/><br/>
+
+<!-- Categorized pill grid — modern touch -->
+<img src="https://img.shields.io/badge/Frontend-0F172A?style=flat-square&labelColor=0F172A&color=38BDF8" />
+<img src="https://img.shields.io/badge/Backend-0F172A?style=flat-square&labelColor=0F172A&color=38BDF8" />
+<img src="https://img.shields.io/badge/Databases-0F172A?style=flat-square&labelColor=0F172A&color=38BDF8" />
+<img src="https://img.shields.io/badge/DevOps-0F172A?style=flat-square&labelColor=0F172A&color=38BDF8" />
+<img src="https://img.shields.io/badge/Design-0F172A?style=flat-square&labelColor=0F172A&color=38BDF8" />
+
 </div>
 
 <br/>
@@ -67,12 +87,12 @@ I obsess over **clean architecture**, **blazing-fast load times**, and **shippin
 
 ### `⟩` GitHub Analytics
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ThelaOffcial&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=00E0FF&icon_color=00E0FF&text_color=8B949E&border_radius=12" />
-<img width="49%" src="https://github-readme-streak-stats.demolab.com?user=ThelaOffcial&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=1F242C&ring=00E0FF&fire=00E0FF&currStreakLabel=00E0FF&sideLabels=8B949E&dates=8B949E&border_radius=12" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ThelaOffcial&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8&border_radius=16" />
+<img width="49%" src="https://github-readme-streak-stats.demolab.com?user=ThelaOffcial&theme=github-dark-blue&hide_border=true&background=0F172A&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=94A3B8&border_radius=16" />
 
 <br/><br/>
 
-<img width="94%" src="https://github-readme-activity-graph.vercel.app/graph?username=ThelaOffcial&theme=github-compact&bg_color=0D1117&color=00E0FF&line=00E0FF&point=FFFFFF&area=true&hide_border=true&radius=12" />
+<img width="94%" src="https://github-readme-activity-graph.vercel.app/graph?username=ThelaOffcial&theme=github-compact&bg_color=0F172A&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true&radius=16" />
 
 <br/><br/>
 
@@ -89,17 +109,13 @@ I obsess over **clean architecture**, **blazing-fast load times**, and **shippin
 ### `⟩` Selected Work
 
 <a href="https://github.com/ThelaOffcial/DualSyntax">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ThelaOffcial&repo=DualSyntax&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00E0FF&icon_color=00E0FF&text_color=8B949E&border_radius=12" />
-</a>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ThelaOffcial&repo=DualSyntax&theme=github_dark&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8&border_radius=16" /></a>
 <a href="https://github.com/ThelaOffcial/Novamart">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ThelaOffcial&repo=Novamart&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00E0FF&icon_color=00E0FF&text_color=8B949E&border_radius=12" />
-</a>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ThelaOffcial&repo=Novamart&theme=github_dark&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8&border_radius=16" /></a>
 <a href="https://github.com/ThelaOffcial/AliMedia">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ThelaOffcial&repo=AliMedia&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00E0FF&icon_color=00E0FF&text_color=8B949E&border_radius=12" />
-</a>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ThelaOffcial&repo=AliMedia&theme=github_dark&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8&border_radius=16" /></a>
 <a href="https://github.com/ThelaOffcial/Food-Online-Delivery-system">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ThelaOffcial&repo=Food-Online-Delivery-system&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00E0FF&icon_color=00E0FF&text_color=8B949E&border_radius=12" />
-</a>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ThelaOffcial&repo=Food-Online-Delivery-system&theme=github_dark&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8&border_radius=16" /></a>
 
 </div>
 
@@ -109,7 +125,7 @@ I obsess over **clean architecture**, **blazing-fast load times**, and **shippin
 
 <div align="center">
 
-### `⟩` Dual Syntax
+### `⟩` DualSyntax
 
 **Code · Create · Deliver**
 
@@ -118,8 +134,7 @@ I obsess over **clean architecture**, **blazing-fast load times**, and **shippin
 <br/>
 
 <a href="https://dualsyntax.com">
-  <img src="https://img.shields.io/badge/→%20Visit%20DualSyntax-00E0FF?style=for-the-badge&labelColor=00E0FF&color=00E0FF&logoColor=0D1117" />
-</a>
+  <img src="https://img.shields.io/badge/→%20Visit%20DualSyntax-38BDF8?style=for-the-badge&labelColor=38BDF8&color=38BDF8&logoColor=0F172A" /></a>
 
 </div>
 
@@ -129,7 +144,7 @@ I obsess over **clean architecture**, **blazing-fast load times**, and **shippin
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6FD8,50:6C63FF,100:00E0FF&height=130&section=footer&text=Let%27s%20build%20something.&fontSize=26&fontColor=ffffff&fontAlignY=72&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0F172A&height=140&section=footer&text=Let%27s%20build%20something%20legendary.&fontSize=24&fontColor=38BDF8&fontAlignY=72&animation=twinkling" width="100%" />
 
 <sub><code>thelaoffcial@github:~$ contact --portfolio <a href="https://samithudinil.vercel.app">samithudinil.vercel.app</a></code></sub>
 
